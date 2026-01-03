@@ -1,0 +1,3 @@
+# Requirements for Phase I Todo Application
+# This application uses only standard Python libraries
+# Python 3.13+ is required
